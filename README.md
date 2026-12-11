@@ -1,0 +1,3 @@
+# KLEEN Aesthetics
+Run `npm install` then `npm run dev` and open http://localhost:3000. Production: `npm run build` then `npm start`.
+Single-page responsive Next.js App Router website. Original logo and portrait extracted from supplied portfolio. Treatment catalogue includes names from the overview and detailed sections. Pricing omitted pending confirmation. Consultation uses telephone and a proposed WhatsApp link (confirm the number accepts WhatsApp before publishing); no backend or confirmed booking system. Review clinical service names and spelling with studio before launch. Google Fonts load externally with local fallbacks. No stock imagery or invented testimonials.
